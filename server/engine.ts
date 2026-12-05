@@ -44,7 +44,7 @@ export async function auditSite(rawUrl: string): Promise<Audit> {
   for (const [n, re] of soc) { const f = html.match(re); if (f) base.socials[n] = f[0]; }
   base.phone = /href=["']tel:/i.test(html) || /\(\d{3}\)\s?\d{3}-\d{4}|\d{3}[-.]\d{3}[-.]\d{4}/.test(html);
   base.booking = /(book now|reserve|reservation|order online|order now|schedule|appointment|opentable|resy|toasttab|square\.site|vagaro|booksy|doordash|ubereats)/i.test(html);
-  const yrs = [...html.matchAll(/(?:©|&copy;|copyright)\s*(?:\d{4}\s*[-–]\s*)?(\d{4})/gi)].map(x => +x[1]).filter(y => y > 1995 && y < 2100);
+  const yrs = Array.from(html.matchAll(/(?:©|&copy;|copyright)\s*(?:\d{4}\s*[-–]\s*)?(\d{4})/gi)).map(x => +x[1]).filter(y => y > 1995 && y < 2100);
   base.copyrightYear = yrs.length ? Math.max(...yrs) : null;
   base.h1Count = (html.match(/<h1[\s>]/gi) || []).length;
   const imgs = html.match(/<img\b[^>]*>/gi) || []; base.imgCount = imgs.length; base.imgNoAlt = imgs.filter(i => !/\balt=["'][^"']+["']/i.test(i)).length;
