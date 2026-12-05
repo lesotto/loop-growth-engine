@@ -30,8 +30,8 @@ export default function Console() {
   const imp = useMutation({ mutationFn: async () => (await apiRequest("POST", "/api/venues/import", { csv })).json(), onSuccess: (d: any) => { setImpOpen(false); refresh(); toast({ title: `Imported ${d.added} venues`, description: d.errors?.length ? d.errors.slice(0, 2).join("; ") : undefined }); } });
 
   const vs = venues.data || [];
-  const ready = vs.filter(v => v.pkg); const subs = vs.filter(v => v.status === "subscribed");
-  const pipeline = ready.reduce((s, v) => s + (TIERS.find(t => t.id === v.pkg.recommendedTier)?.price || 0), 0);
+  const ready = vs.filter(v => v.pkg); const open = ready.filter(v => v.status !== "subscribed"); const subs = vs.filter(v => v.status === "subscribed");
+  const pipeline = open.reduce((s, v) => s + (TIERS.find(t => t.id === v.pkg.recommendedTier)?.price || 0), 0);
   const mrr = subs.reduce((s, v) => s + (TIERS.find(t => t.id === v.plan)?.price || 0), 0);
   const scored = vs.filter(v => v.score != null); const avg = scored.length ? Math.round(scored.reduce((s, v) => s + v.score, 0) / scored.length) : null;
   const kpis = [["Venues in list", vs.length], ["Sites audited", scored.length], ["Avg site score", avg ?? "—"], ["Offers ready", ready.length], ["Offer pipeline / mo", fmt(pipeline)], ["Subscribed MRR", fmt(mrr)]];

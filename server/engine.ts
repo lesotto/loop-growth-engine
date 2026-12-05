@@ -79,6 +79,20 @@ export function scoreAudit(a: Audit) {
 }
 
 const client = new Anthropic();
+async function llm(prompt: string): Promise<string> {
+  try {
+    const r = await fetch(`${process.env.OPENAI_BASE_URL}/responses`, { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` }, body: JSON.stringify({ model: "gpt_5_4", input: prompt }) });
+    if (!r.ok) throw new Error(`HTTP ${r.status} ${(await r.text()).slice(0, 120)}`);
+    const j: any = await r.json();
+    const t = j.output_text || (j.output || []).flatMap((o: any) => o.content || []).map((c: any) => c.text || "").join("");
+    if (!t) throw new Error("empty response");
+    return t;
+  } catch (e: any) {
+    console.error("primary LLM failed, trying backup:", e?.message);
+    const msg = await client.messages.create({ model: "claude_haiku_4_5", max_tokens: 6000, messages: [{ role: "user", content: prompt }] });
+    return msg.content.map((c: any) => c.text || "").join("");
+  }
+}
 
 function fallbackPkg(v: Venue, a: Audit): Pkg {
   const cat = v.category.toLowerCase();
@@ -117,8 +131,7 @@ Return ONLY JSON with this exact shape:
 "video":{"title":"","scenes":[{"headline":"max 6 words","narration":"1-2 sentences spoken to the owner"}] (5 scenes, about 70 seconds total, scene 1 names a real finding from the audit, last scene states the price and the next step)},
 "emails":[{"day":0,"subject":"","body":"plain text email from the Loop TV ${loc.region} venue team, references 1-2 real audit findings, links to 'your personalized plan'"}] (3 emails on days 0, 3 and 8)}`;
   try {
-    const msg = await client.messages.create({ model: "claude_sonnet_5_5", max_tokens: 6000, messages: [{ role: "user", content: prompt }] });
-    const txt = msg.content.map((c: any) => c.text || "").join("");
+    const txt = await llm(prompt);
     const pkg = extractJson(txt) as Pkg;
     if (!pkg?.website || !pkg?.social?.posts?.length) throw new Error("incomplete package");
     return { pkg, source: "ai" };
