@@ -165,12 +165,12 @@ export const sweepState = { running: false, done: 0, total: 0 };
 export async function sweep(ids: number[]) {
   if (sweeping) return; sweeping = true;
   Object.assign(sweepState, { running: true, done: 0, total: ids.length });
-  storage.log(null, "Sweep Orchestrator", `Starting sweep of ${ids.length} venue websites`);
+  storage.log(null, "Sweep Orchestrator", `Starting sweep of ${ids.length} venue website${ids.length > 1 ? "s" : ""}`);
   for (const id of ids) {
     try { await processVenue(id); } catch (e: any) { storage.update(id, { status: "error" }); storage.log(id, "Sweep Orchestrator", "Failed: " + String(e?.message || e).slice(0, 140)); }
     sweepState.done++; await sleep(200);
   }
-  storage.log(null, "Sweep Orchestrator", `Sweep complete: ${sweepState.done} venues processed`);
+  storage.log(null, "Sweep Orchestrator", `Sweep complete: ${sweepState.done} of ${ids.length} venues in this run processed`);
   sweepState.running = false; sweeping = false;
 }
 

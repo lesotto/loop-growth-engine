@@ -61,7 +61,7 @@ export default function Console() {
                 {venues.isLoading && <tr><td colSpan={7} className="p-6 text-center text-muted-foreground">Loading venues…</td></tr>}
                 {vs.map(v => (
                   <tr key={v.id} className="border-b last:border-0 hover:bg-muted/40" data-testid={`row-venue-${v.id}`}>
-                    <td className="p-3 min-w-0"><p className="font-medium">{v.name}</p><p className="text-xs text-muted-foreground break-all">{v.url.replace(/^https?:\/\//, "")} · {v.category}</p></td>
+                    <td className="p-3 min-w-0"><p className="font-medium">{v.name}</p><p className="text-xs text-muted-foreground [overflow-wrap:anywhere]">{v.url.replace(/^https?:\/\//, "")}</p><p className="text-xs text-muted-foreground">{v.category}</p></td>
                     <td className="p-3 hidden md:table-cell whitespace-nowrap">{v.city}, {v.state}<p className="text-xs text-muted-foreground">{v.locale.team}</p></td>
                     <td className="p-3"><StatusPill s={v.status} /></td>
                     <td className="p-3"><ScoreChip n={v.score} /></td>
