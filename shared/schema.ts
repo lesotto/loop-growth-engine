@@ -28,7 +28,7 @@ export const venues = sqliteTable("venues", {
 
 export const insertVenueSchema = createInsertSchema(venues, {
   name: z.string().min(1),
-  url: z.string().min(4),
+  url: z.string().min(4).max(300).transform(u => /^https?:\/\//i.test(u.trim()) ? u.trim() : "https://" + u.trim()).refine(u => /^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}(?::\d+)?(\/[^\s]*)?$/i.test(u), "Must be a website address"),
   city: z.string().min(1),
   state: z.string().min(2),
   category: z.string().min(1),

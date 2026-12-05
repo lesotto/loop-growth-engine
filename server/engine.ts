@@ -2,11 +2,43 @@ import Anthropic from "@anthropic-ai/sdk";
 import { spawn } from "node:child_process";
 import path from "node:path";
 import fs from "node:fs";
+import dns from "node:dns/promises";
+import net from "node:net";
 import { storage } from "./storage";
 import type { Audit, Pkg, Venue } from "@shared/schema";
 import { locale } from "@shared/pricing";
 
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 LoopGrowthAuditBot/1.0";
+
+function privateIp(ip: string) {
+  if (net.isIPv6(ip)) { const l = ip.toLowerCase(); if (l.startsWith("::ffff:")) return privateIp(l.slice(7)); return l === "::1" || l === "::" || l.startsWith("fc") || l.startsWith("fd") || l.startsWith("fe80"); }
+  const [a, b] = ip.split(".").map(Number);
+  return a === 10 || a === 127 || a === 0 || (a === 169 && b === 254) || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 100 && b >= 64 && b <= 127) || a >= 224;
+}
+async function assertPublic(u: string) {
+  const url = new URL(u);
+  if (!/^https?:$/.test(url.protocol)) throw new Error("Only http and https websites can be audited");
+  const host = url.hostname.replace(/^\[|\]$/g, "");
+  if (/^localhost$/i.test(host) || host.endsWith(".local") || host.endsWith(".internal")) throw new Error("Private addresses cannot be audited");
+  const addrs = net.isIP(host) ? [host] : (await dns.lookup(host, { all: true })).map(a => a.address);
+  if (!addrs.length || addrs.some(privateIp)) throw new Error("Private addresses cannot be audited");
+}
+async function safeFetch(start: string, signal: AbortSignal) {
+  let u = start;
+  for (let i = 0; i < 5; i++) {
+    await assertPublic(u);
+    const r = await fetch(u, { headers: { "User-Agent": UA, Accept: "text/html" }, redirect: "manual", signal });
+    if (r.status >= 300 && r.status < 400 && r.headers.get("location")) { u = new URL(r.headers.get("location")!, u).toString(); continue; }
+    return { r, finalUrl: u };
+  }
+  throw new Error("Too many redirects");
+}
+async function readCapped(r: Response, max = 3_000_000) {
+  const reader = r.body?.getReader(); if (!reader) return "";
+  const chunks: Uint8Array[] = []; let n = 0;
+  while (true) { const { done, value } = await reader.read(); if (done) break; n += value.length; chunks.push(value); if (n > max) { reader.cancel(); break; } }
+  return Buffer.concat(chunks).toString("utf8");
+}
 
 export async function auditSite(rawUrl: string): Promise<Audit> {
   const url = /^https?:\/\//i.test(rawUrl) ? rawUrl : "https://" + rawUrl;
@@ -15,10 +47,9 @@ export async function auditSite(rawUrl: string): Promise<Audit> {
   let html = "";
   try {
     const ctrl = new AbortController(); const to = setTimeout(() => ctrl.abort(), 15000);
-    const r = await fetch(url, { headers: { "User-Agent": UA, Accept: "text/html" }, redirect: "follow", signal: ctrl.signal });
-    clearTimeout(to);
-    base.httpStatus = r.status; base.finalUrl = r.url; base.https = r.url.startsWith("https");
-    html = await r.text(); base.responseMs = Date.now() - t0; base.pageKb = Math.round(Buffer.byteLength(html) / 1024);
+    const { r, finalUrl } = await safeFetch(url, ctrl.signal);
+    base.httpStatus = r.status; base.finalUrl = finalUrl; base.https = finalUrl.startsWith("https");
+    html = await readCapped(r); clearTimeout(to); base.responseMs = Date.now() - t0; base.pageKb = Math.round(Buffer.byteLength(html) / 1024);
     base.ok = r.ok;
     if ([401, 403, 429].includes(r.status)) {
       base.error = "blocked";

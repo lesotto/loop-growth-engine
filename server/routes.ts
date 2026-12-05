@@ -18,11 +18,18 @@ const SAMPLES = [
 ];
 
 const hydrate = (v: any) => ({ ...v, audit: v.audit ? JSON.parse(v.audit) : null, pkg: v.pkg ? JSON.parse(v.pkg) : null, onboarding: v.onboarding ? JSON.parse(v.onboarding) : null, locale: locale(v.state) });
-const csv = (s: any) => `"${String(s ?? "").replace(/"/g, '""')}"`;
+const csv = (s: any) => { let v = String(s ?? ""); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return `"${v.replace(/"/g, '""')}"`; };
+const READONLY = process.env.DEMO_READONLY === "1";
 
 export async function registerRoutes(httpServer: Server, app: Express): Promise<Server> {
   if (storage.list().length === 0) SAMPLES.forEach(s => storage.create({ ...s, contactName: "", contactEmail: "", sample: 1 }));
 
+  app.get("/api/config", (_req, res) => res.json({ readOnly: READONLY }));
+  app.use((req, res, next) => {
+    if (!READONLY || req.method === "GET") return next();
+    if (req.method === "POST" && /^\/api\/venues\/\d+\/subscribe$/.test(req.path)) return next();
+    res.status(403).json({ message: "This public demo is read-only. Sweeps, imports and approvals run in the private workspace." });
+  });
   app.get("/api/venues", (_req, res) => res.json(storage.list().map(hydrate)));
   app.get("/api/venues/:id", (req, res) => { const v = storage.get(+req.params.id); v ? res.json(hydrate(v)) : res.status(404).json({ message: "Not found" }); });
   app.post("/api/venues", (req, res) => {
@@ -74,7 +81,10 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
 
   app.post("/api/venues/:id/subscribe", (req, res) => {
     const id = +req.params.id; const tier = TIERS.find(t => t.id === req.body?.tier); const v = storage.get(id); if (!v || !tier) return res.sendStatus(400);
-    storage.update(id, { plan: tier.id, status: "subscribed", onboarding: JSON.stringify(req.body?.onboarding || {}) });
+    const o = req.body?.onboarding || {}; const clip = (x: any, n: number) => String(x ?? "").slice(0, n);
+    const onboarding = { contact: clip(o.contact, 80), email: clip(o.email, 120), goals: clip(o.goals, 600), voice: clip(o.voice, 200), approveEachPost: o.approveEachPost !== false };
+    if (READONLY) return res.json({ ...hydrate(v), plan: tier.id, status: "subscribed", onboarding, demo: true });
+    storage.update(id, { plan: tier.id, status: "subscribed", onboarding: JSON.stringify(onboarding) });
     storage.log(id, "Account Manager", `${v.name} started ${tier.name} at $${tier.price.toLocaleString()}/mo (test checkout, payments not connected)`);
     storage.log(id, "Social Strategist", "Month 1 calendar locked. Posts go to the owner for one-tap approval before scheduling");
     res.json(hydrate(storage.get(id)!));

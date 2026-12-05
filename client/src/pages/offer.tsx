@@ -7,6 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Switch } from "@/components/ui/switch";
 import { apiRequest, queryClient } from "@/lib/queryClient";
 import { WebsiteMock, Sponsored, SocialCalendar, VideoExplainer, TierCards } from "@/components/pkg";
+import { useReadOnly } from "@/components/shell";
 import { Tv, AlertTriangle, CheckCircle2, ArrowLeft, Loader2, RefreshCw } from "lucide-react";
 import { TIERS, fmt, type TierId } from "@shared/pricing";
 
@@ -22,10 +23,10 @@ export default function Offer() {
   const inv = () => { queryClient.invalidateQueries({ queryKey: ["/api/venues", id] }); queryClient.invalidateQueries({ queryKey: ["/api/venues"] }); };
   const sub = useMutation({ mutationFn: async () => (await apiRequest("POST", `/api/venues/${id}/subscribe`, { tier, onboarding: ob })).json(), onSuccess: inv });
   const refresh = useMutation({ mutationFn: async () => apiRequest("POST", `/api/venues/${id}/refresh-month`), onSuccess: inv });
-  const v = q.data;
+  const v = q.data; const ro = useReadOnly();
   if (!v?.pkg) return <div className="p-10 text-muted-foreground">{q.isLoading ? "Loading your plan…" : "This plan is still being prepared."}</div>;
   const p = v.pkg; const top = v.audit.issues.filter((i: any) => i.severity !== "low").slice(0, 4);
-  const plan = TIERS.find(t => t.id === v.plan);
+  const plan = TIERS.find(t => t.id === ((sub.data as any)?.plan || v.plan)); const onb = (sub.data as any)?.onboarding || v.onboarding;
   return (
     <div className="min-h-screen">
       <header className="border-b"><div className="max-w-5xl mx-auto px-4 h-14 flex items-center gap-2">
@@ -42,7 +43,7 @@ export default function Offer() {
 
         {plan && <div className="rounded-lg border border-primary bg-primary/10 p-5 mb-6" data-testid="panel-subscribed">
           <p className="font-semibold flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" />You're on {plan.name} at {fmt(plan.price)}/month</p>
-          <p className="text-sm text-muted-foreground mt-1">Your month 1 calendar is below. {v.onboarding?.approveEachPost !== false ? "Every post comes to you for a one-tap yes before it goes live." : "Posts publish on schedule; you can pause any of them."} Test checkout: payments are not connected in this preview.</p>
+          <p className="text-sm text-muted-foreground mt-1">Your month 1 calendar is below. {onb?.approveEachPost !== false ? "Every post comes to you for a one-tap yes before it goes live." : "Posts publish on schedule; you can pause any of them."} {ro ? "Demo checkout: nothing is charged or saved on this public demo." : "Test checkout: payments are not connected in this preview."}</p>
         </div>}
 
         <Section n="01" title="What we found on your website" sub={`Our audit bot visited ${v.audit.finalUrl.replace(/^https?:\/\//, "")} on ${new Date(v.audit.fetchedAt).toLocaleDateString()}.`}>
@@ -55,7 +56,7 @@ export default function Offer() {
         <Section n="03" title="Your new website" sub="Mobile-first, fast, and built so a search turns into a visit. We host and maintain it."><WebsiteMock pkg={p} name={v.name} city={v.city} /></Section>
         <Section n="04" title="Your sponsored story" sub="Published on your site and on the Loop TV national site, with a matching promo on nearby Loop TV screens."><Sponsored pkg={p} name={v.name} /></Section>
         <Section n="05" title="Your first month of social" sub="Planned, written and refreshed through the month. You approve; we post.">
-          {plan && <Button variant="outline" size="sm" className="mb-3" onClick={() => refresh.mutate()} disabled={refresh.isPending} data-testid="button-refresh-ideas">{refresh.isPending ? <Loader2 className="h-4 w-4 mr-1 animate-spin" /> : <RefreshCw className="h-4 w-4 mr-1" />}Get fresh post ideas</Button>}
+          {plan && !ro && <Button variant="outline" size="sm" className="mb-3" onClick={() => refresh.mutate()} disabled={refresh.isPending} data-testid="button-refresh-ideas">{refresh.isPending ? <Loader2 className="h-4 w-4 mr-1 animate-spin" /> : <RefreshCw className="h-4 w-4 mr-1" />}Get fresh post ideas</Button>}
           <SocialCalendar pkg={p} />
         </Section>
 

@@ -1,7 +1,7 @@
 import { useQuery, useMutation } from "@tanstack/react-query";
 import { Link } from "wouter";
 import { useState } from "react";
-import { Shell, StatusPill, ScoreChip, timeAgo } from "@/components/shell";
+import { Shell, StatusPill, ScoreChip, timeAgo, useReadOnly } from "@/components/shell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -16,7 +16,7 @@ const API_BASE = "__PORT_5000__".startsWith("__") ? "" : "__PORT_5000__";
 const AGENTS = [["Site Auditor", "Reads each venue's live website and scores it"], ["Offer Architect", "Picks the plan and writes the offer"], ["Web Builder", "Designs the new mobile-first site"], ["Content Editor", "Writes sponsored stories for the venue and Loop TV national"], ["Social Strategist", "Plans and refreshes the monthly social calendar"], ["Video Producer", "Scripts and narrates the video explainer"], ["Outreach Agent", "Drafts the HubSpot email sequence by region"]];
 
 export default function Console() {
-  const { toast } = useToast();
+  const { toast } = useToast(); const ro = useReadOnly();
   const sweep = useQuery<{ running: boolean; done: number; total: number }>({ queryKey: ["/api/sweep"], refetchInterval: 2000 });
   const live = !!sweep.data?.running;
   const venues = useQuery<any[]>({ queryKey: ["/api/venues"], refetchInterval: live ? 2000 : false });
@@ -41,10 +41,10 @@ export default function Console() {
       <div className="flex flex-wrap items-end gap-3 mb-5">
         <div className="min-w-0"><h1 className="text-xl font-bold">Venue sweep console</h1><p className="text-sm text-muted-foreground">The bot reads every Loop TV customer website, scores it, then the AI workforce builds a personalized growth offer.</p></div>
         <div className="flex flex-wrap gap-2 ml-auto">
-          <Button variant="outline" onClick={() => setAddOpen(true)} data-testid="button-add-venue"><Plus className="h-4 w-4 mr-1" />Add venue</Button>
-          <Button variant="outline" onClick={() => setImpOpen(true)} data-testid="button-import"><Upload className="h-4 w-4 mr-1" />Import customer CSV</Button>
+          <Button variant="outline" onClick={() => setAddOpen(true)} disabled={ro} data-testid="button-add-venue"><Plus className="h-4 w-4 mr-1" />Add venue</Button>
+          <Button variant="outline" onClick={() => setImpOpen(true)} disabled={ro} data-testid="button-import"><Upload className="h-4 w-4 mr-1" />Import customer CSV</Button>
           <Button variant="outline" asChild data-testid="link-export-hubspot"><a href={`${API_BASE}/api/export/hubspot.csv`} target="_blank" rel="noopener noreferrer"><Download className="h-4 w-4 mr-1" />HubSpot CSV</a></Button>
-          <Button onClick={() => run.mutate()} disabled={live || run.isPending} data-testid="button-run-sweep">{live ? <Loader2 className="h-4 w-4 mr-1 animate-spin" /> : <Radar className="h-4 w-4 mr-1" />}{live ? `Sweeping ${sweep.data!.done}/${sweep.data!.total}` : "Run sweep"}</Button>
+          <Button onClick={() => run.mutate()} disabled={ro || live || run.isPending} data-testid="button-run-sweep">{live ? <Loader2 className="h-4 w-4 mr-1 animate-spin" /> : <Radar className="h-4 w-4 mr-1" />}{live ? `Sweeping ${sweep.data!.done}/${sweep.data!.total}` : "Run sweep"}</Button>
         </div>
       </div>
 

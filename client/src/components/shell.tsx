@@ -1,7 +1,10 @@
 import { Link, useLocation } from "wouter";
-import { Tv } from "lucide-react";
+import { Tv, Eye } from "lucide-react";
+import { useQuery } from "@tanstack/react-query";
+export function useReadOnly() { const q = useQuery<{ readOnly: boolean }>({ queryKey: ["/api/config"] }); return !!q.data?.readOnly; }
+export const safeHref = (u: string) => /^https?:\/\//i.test(u) ? u : undefined;
 export function Shell({ children }: { children: React.ReactNode }) {
-  const [loc] = useLocation();
+  const [loc] = useLocation(); const ro = useReadOnly();
   const tab = (href: string, label: string) => { const on = href === "/" ? loc === "/" || loc.startsWith("/venue") : loc.startsWith(href);
     return <Link href={href} className={`px-3 py-1.5 rounded-md text-sm ${on ? "bg-secondary text-foreground font-medium" : "text-muted-foreground hover:text-foreground"}`} data-testid={`link-nav-${label.toLowerCase()}`}>{label}</Link>; };
   return (
@@ -13,6 +16,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <span className="ml-auto text-xs text-muted-foreground hidden md:inline">FuzeBox AI workforce for Loop TV venues</span>
         </div>
       </header>
+      {ro && <div className="border-b bg-primary/10"><div className="max-w-7xl mx-auto px-4 py-2 text-xs flex items-center gap-2" data-testid="banner-readonly"><Eye className="h-3.5 w-3.5 text-primary" />Public demo, view only. Sweeps, imports, approvals and new narration run in the private FuzeBox workspace.</div></div>}
       <main className="max-w-7xl mx-auto px-4 py-6">{children}</main>
     </div>
   );

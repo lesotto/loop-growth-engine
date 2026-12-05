@@ -75,7 +75,7 @@ export function SocialCalendar({ pkg }: { pkg: Pkg }) {
   );
 }
 
-export function VideoExplainer({ id, pkg, audio, name }: { id: number; pkg: Pkg; audio: string | null; name: string }) {
+export function VideoExplainer({ id, pkg, audio, name, canRecord = true }: { id: number; pkg: Pkg; audio: string | null; name: string; canRecord?: boolean }) {
   const scenes = pkg.video.scenes; const ref = useRef<HTMLAudioElement>(null);
   const [idx, setIdx] = useState(0); const [playing, setPlaying] = useState(false); const [busy, setBusy] = useState(false); const [err, setErr] = useState("");
   const words = scenes.map(s => s.narration.split(/\s+/).length); const total = words.reduce((a, b) => a + b, 0);
@@ -105,7 +105,7 @@ export function VideoExplainer({ id, pkg, audio, name }: { id: number; pkg: Pkg;
       {audio && <audio ref={ref} src={`${API_BASE}/api/media/${audio}`} preload="auto" />}
       <div className="flex flex-wrap items-center gap-2">
         <Button onClick={toggle} data-testid="button-play-video">{playing ? <Pause className="h-4 w-4 mr-1" /> : <Play className="h-4 w-4 mr-1" />}{playing ? "Pause" : audio ? "Play with narration" : "Play silent preview"}</Button>
-        {!audio && <Button variant="outline" onClick={record} disabled={busy} data-testid="button-record-narration">{busy ? <Loader2 className="h-4 w-4 mr-1 animate-spin" /> : <Mic className="h-4 w-4 mr-1" />}{busy ? "Recording narrator…" : "Record narrated version"}</Button>}
+        {!audio && canRecord && <Button variant="outline" onClick={record} disabled={busy} data-testid="button-record-narration">{busy ? <Loader2 className="h-4 w-4 mr-1 animate-spin" /> : <Mic className="h-4 w-4 mr-1" />}{busy ? "Recording narrator…" : "Record narrated version"}</Button>}
         <span className="text-xs text-muted-foreground">{audio ? "Narrated by an AI voice" : "About 70 seconds when narrated"}</span>
       </div>
       {err && <p className="text-sm text-destructive">{err}</p>}
