@@ -2,9 +2,9 @@ import type { Express } from "express";
 import type { Server } from "node:http";
 import path from "node:path";
 import fs from "node:fs";
-import { storage } from "./storage";
 import { insertVenueSchema, type Pkg, type Audit } from "@shared/schema";
-import { sweep, sweepState, processVenue, renderVoiceover, MEDIA_DIR, generatePackage } from "./engine";
+import { sweep, sweepState, processVenue, renderVoiceover, mediaFile, generatePackage } from "./engine";
+import { storage, loadSeed } from "./storage";
 import { locale, TIERS } from "@shared/pricing";
 
 const SAMPLES = [
@@ -22,7 +22,7 @@ const csv = (s: any) => { let v = String(s ?? ""); if (/^[=+\-@\t\r]/.test(v)) v
 const READONLY = process.env.DEMO_READONLY === "1";
 
 export async function registerRoutes(httpServer: Server, app: Express): Promise<Server> {
-  if (storage.list().length === 0) SAMPLES.forEach(s => storage.create({ ...s, contactName: "", contactEmail: "", sample: 1 }));
+  if (storage.list().length === 0 && !loadSeed()) SAMPLES.forEach(s => storage.create({ ...s, contactName: "", contactEmail: "", sample: 1 }));
 
   app.get("/api/config", (_req, res) => res.json({ readOnly: READONLY }));
   app.use((req, res, next) => {
@@ -75,7 +75,7 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
     } catch (e: any) { storage.log(id, "Video Producer", "Narration failed: " + String(e.message).slice(0, 120)); res.status(500).json({ message: "Narration failed" }); }
   });
   app.get("/api/media/:file", (req, res) => {
-    const f = path.join(MEDIA_DIR, path.basename(req.params.file)); if (!fs.existsSync(f)) return res.sendStatus(404);
+    const f = mediaFile(req.params.file); if (!fs.existsSync(f)) return res.sendStatus(404);
     res.setHeader("Content-Type", "audio/mpeg"); fs.createReadStream(f).pipe(res);
   });
 

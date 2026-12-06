@@ -1,0 +1,608 @@
+{
+  "venues": [
+    {
+      "id": 1,
+      "name": "Wynkoop Brewing Company",
+      "url": "https://wynkoop.com",
+      "city": "Denver",
+      "state": "CO",
+      "category": "Brewpub and bar",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 89,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:14.330Z\",\"ok\":true,\"httpStatus\":200,\"finalUrl\":\"https://wynkoop.com\",\"https\":true,\"responseMs\":1009,\"pageKb\":218,\"title\":\"Wynkoop\",\"description\":\"\",\"viewport\":true,\"openGraph\":true,\"schemaOrg\":true,\"platform\":\"WordPress\",\"socials\":{\"Facebook\":\"https://www.facebook.com/WynkoopBrewingCompany\",\"Instagram\":\"http://instagram.com/wynkoopbrew\",\"X\":\"http://twitter.com/share?url=https://www.westword.com/news/denver-brewpub-lower-downtown-historic-district-revival-40966498/&text=Brewing+a+Legacy+in+LoDo\",\"Yelp\":\"https://www.yelp.com/reservations/wynkoop-brewing-denver-2/widget?color-scheme=light&orientation=horizontal&color=a2532e\"},\"phone\":true,\"booking\":true,\"copyrightYear\":2026,\"h1Count\":6,\"imgCount\":38,\"imgNoAlt\":24,\"issues\":[{\"severity\":\"med\",\"text\":\"Missing meta description, so Google writes its own snippet\"},{\"severity\":\"low\",\"text\":\"24 of 38 images lack alt text (accessibility and search)\"}],\"strengths\":[\"Secure HTTPS connection\",\"Mobile viewport set\",\"Structured data present\",\"4 social profiles linked\",\"Booking or ordering call to action\"]}",
+      "pkg": "{\"recommendedTier\":\"leader\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Wynkoop Brewing Company: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Denver's favorite brewpub and bar\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Wynkoop Brewing Company: why Denver keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Wynkoop Brewing Company has become a fixture in Denver. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Wynkoop Brewing Company in Denver, CO\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Denver\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Wynkoop Brewing Company: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Wynkoop Brewing Company x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Wynkoop Brewing Company's website and found 2 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Wynkoop Brewing Company: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://wynkoop.com. We found 2 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-1-1796514728375.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:15.348Z"
+    },
+    {
+      "id": 2,
+      "name": "Floyd's 99 Barbershop",
+      "url": "https://floydsbarbershop.com",
+      "city": "Denver",
+      "state": "CO",
+      "category": "Barbershop",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 100,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:15.349Z\",\"ok\":true,\"httpStatus\":200,\"finalUrl\":\"https://www.floydsbarbershop.com/\",\"https\":true,\"responseMs\":574,\"pageKb\":194,\"title\":\"Floyd’s 99 Barbershop | Haircuts Near Me &amp; Book Online\",\"description\":\"Floyd’s 99 Barbershop is for everyone. Find expert haircuts, fades, color, shaves, and grooming services near you. Choose your stylist and book online today.\",\"viewport\":true,\"openGraph\":true,\"schemaOrg\":true,\"platform\":\"WordPress\",\"socials\":{\"Facebook\":\"https://www.facebook.com/floyds99barbershop\",\"Instagram\":\"https://www.instagram.com/floyds99barbershop\",\"TikTok\":\"https://www.tiktok.com/@floyds99barbershop\",\"YouTube\":\"https://www.youtube.com/@Floyds99Barbershop\",\"LinkedIn\":\"https://www.linkedin.com/company/floyds-99-barbershop/\"},\"phone\":true,\"booking\":true,\"copyrightYear\":null,\"h1Count\":1,\"imgCount\":21,\"imgNoAlt\":8,\"issues\":[],\"strengths\":[\"Secure HTTPS connection\",\"Mobile viewport set\",\"Structured data present\",\"5 social profiles linked\",\"Booking or ordering call to action\"]}",
+      "pkg": "{\"recommendedTier\":\"leader\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Floyd's 99 Barbershop: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Denver's favorite barbershop\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Floyd's 99 Barbershop: why Denver keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Floyd's 99 Barbershop has become a fixture in Denver. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Floyd's 99 Barbershop in Denver, CO\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Denver\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Floyd's 99 Barbershop: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Floyd's 99 Barbershop x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Floyd's 99 Barbershop's website and found 0 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Floyd's 99 Barbershop: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://www.floydsbarbershop.com/. We found 0 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-2-1796514728366.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:15.927Z"
+    },
+    {
+      "id": 3,
+      "name": "Sports Column",
+      "url": "https://sportscolumn.com",
+      "city": "Iowa City",
+      "state": "IA",
+      "category": "Sports bar",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 54,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:15.928Z\",\"ok\":true,\"httpStatus\":200,\"finalUrl\":\"https://www.sportscolumn.com/\",\"https\":true,\"responseMs\":741,\"pageKb\":115,\"title\":\"Sportscolumn.com &#8211; Sports News and Commentary\",\"description\":\"\",\"viewport\":true,\"openGraph\":false,\"schemaOrg\":false,\"platform\":\"WordPress\",\"socials\":{},\"phone\":false,\"booking\":true,\"copyrightYear\":null,\"h1Count\":1,\"imgCount\":10,\"imgNoAlt\":2,\"issues\":[{\"severity\":\"med\",\"text\":\"Missing meta description, so Google writes its own snippet\"},{\"severity\":\"med\",\"text\":\"No local-business structured data for Google and AI search answers\"},{\"severity\":\"low\",\"text\":\"No social share preview tags (Open Graph)\"},{\"severity\":\"high\",\"text\":\"No social profiles linked from the website\"},{\"severity\":\"med\",\"text\":\"No short-form video presence (Instagram or TikTok) linked\"},{\"severity\":\"low\",\"text\":\"No tap-to-call phone number found\"}],\"strengths\":[\"Secure HTTPS connection\",\"Mobile viewport set\",\"Booking or ordering call to action\"]}",
+      "pkg": "{\"recommendedTier\":\"leader\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Sports Column: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Iowa City's favorite sports bar\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Sports Column: why Iowa City keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Sports Column has become a fixture in Iowa City. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Sports Column in Iowa City, IA\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Iowa City\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Sports Column: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Sports Column x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Sports Column's website and found 6 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Sports Column: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://www.sportscolumn.com/. We found 6 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-3-1796513959876.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:16.673Z"
+    },
+    {
+      "id": 4,
+      "name": "Novo Coffee",
+      "url": "https://novobrew.com",
+      "city": "Denver",
+      "state": "CO",
+      "category": "Coffee shop",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 81,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:16.674Z\",\"ok\":true,\"httpStatus\":200,\"finalUrl\":\"https://www.novobrew.com/\",\"https\":true,\"responseMs\":1376,\"pageKb\":119,\"title\":\"Home &bull; Novo Brazil\",\"description\":\"Novo Brazil and Nova Kombucha is home to Brazilian inspired flavors of beer and kombucha, all brewed right here in San Diego.\",\"viewport\":true,\"openGraph\":true,\"schemaOrg\":true,\"platform\":\"WordPress\",\"socials\":{\"Facebook\":\"https://www.facebook.com/novobrazilbrewing\",\"Instagram\":\"https://www.instagram.com/novobrazil/\"},\"phone\":false,\"booking\":true,\"copyrightYear\":2024,\"h1Count\":1,\"imgCount\":33,\"imgNoAlt\":15,\"issues\":[{\"severity\":\"med\",\"text\":\"Only 2 social profiles linked (Facebook, Instagram)\"},{\"severity\":\"low\",\"text\":\"No tap-to-call phone number found\"},{\"severity\":\"med\",\"text\":\"Footer copyright reads 2024, a sign the site is not maintained\"}],\"strengths\":[\"Secure HTTPS connection\",\"Mobile viewport set\",\"Structured data present\",\"Booking or ordering call to action\"]}",
+      "pkg": "{\"recommendedTier\":\"leader\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Novo Coffee: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Denver's favorite coffee shop\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Novo Coffee: why Denver keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Novo Coffee has become a fixture in Denver. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Novo Coffee in Denver, CO\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Denver\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Novo Coffee: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Novo Coffee x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Novo Coffee's website and found 3 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Novo Coffee: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://www.novobrew.com/. We found 3 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-4-1796514728358.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:18.054Z"
+    },
+    {
+      "id": 5,
+      "name": "Movement Climbing + Fitness",
+      "url": "https://movementgyms.com",
+      "city": "Denver",
+      "state": "CO",
+      "category": "Gym",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 92,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:18.055Z\",\"ok\":true,\"httpStatus\":200,\"finalUrl\":\"https://movementgyms.com\",\"https\":true,\"responseMs\":310,\"pageKb\":624,\"title\":\"Movement Gyms | Rock Climbing &amp; Classes\",\"description\":\"Movement looks to transform both people and the planet through climbing, yoga, and fitness - a giving community that brings out the best in its members.\",\"viewport\":true,\"openGraph\":true,\"schemaOrg\":true,\"platform\":\"Custom / unknown\",\"socials\":{\"Facebook\":\"https://www.facebook.com/movementgyms\",\"Instagram\":\"https://www.instagram.com/movementgyms\",\"YouTube\":\"https://youtube.com/TrainOn\"},\"phone\":true,\"booking\":false,\"copyrightYear\":null,\"h1Count\":1,\"imgCount\":25,\"imgNoAlt\":10,\"issues\":[{\"severity\":\"med\",\"text\":\"No clear book, reserve or order-online call to action\"}],\"strengths\":[\"Secure HTTPS connection\",\"Mobile viewport set\",\"Structured data present\",\"3 social profiles linked\"]}",
+      "pkg": "{\"recommendedTier\":\"leader\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Movement Climbing + Fitness: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Denver's favorite gym\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Movement Climbing + Fitness: why Denver keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Movement Climbing + Fitness has become a fixture in Denver. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Movement Climbing + Fitness in Denver, CO\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Denver\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Movement Climbing + Fitness: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Movement Climbing + Fitness x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Movement Climbing + Fitness's website and found 1 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Movement Climbing + Fitness: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://movementgyms.com. We found 1 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-5-1796514728396.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:18.374Z"
+    },
+    {
+      "id": 6,
+      "name": "Breckenridge Brewery",
+      "url": "https://breckenridgebrewery.com",
+      "city": "Littleton",
+      "state": "CO",
+      "category": "Brewery and restaurant",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 27,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:18.375Z\",\"ok\":true,\"httpStatus\":200,\"finalUrl\":\"https://www.breckbrew.com/\",\"https\":true,\"responseMs\":408,\"pageKb\":0,\"title\":\"\",\"description\":\"\",\"viewport\":false,\"openGraph\":false,\"schemaOrg\":false,\"platform\":\"Custom / unknown\",\"socials\":{},\"phone\":false,\"booking\":false,\"copyrightYear\":null,\"h1Count\":0,\"imgCount\":0,\"imgNoAlt\":0,\"issues\":[{\"severity\":\"high\",\"text\":\"No mobile viewport tag, so the site likely renders poorly on phones\"},{\"severity\":\"med\",\"text\":\"Missing meta description, so Google writes its own snippet\"},{\"severity\":\"med\",\"text\":\"No local-business structured data for Google and AI search answers\"},{\"severity\":\"low\",\"text\":\"No social share preview tags (Open Graph)\"},{\"severity\":\"high\",\"text\":\"No social profiles linked from the website\"},{\"severity\":\"med\",\"text\":\"No short-form video presence (Instagram or TikTok) linked\"},{\"severity\":\"med\",\"text\":\"No clear book, reserve or order-online call to action\"},{\"severity\":\"low\",\"text\":\"No tap-to-call phone number found\"},{\"severity\":\"low\",\"text\":\"No main H1 heading for search engines\"}],\"strengths\":[\"Secure HTTPS connection\"]}",
+      "pkg": "{\"recommendedTier\":\"spotlight\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Breckenridge Brewery: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Littleton's favorite brewery and restaurant\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Breckenridge Brewery: why Littleton keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Breckenridge Brewery has become a fixture in Littleton. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Breckenridge Brewery in Littleton, CO\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Littleton\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Breckenridge Brewery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Breckenridge Brewery x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Breckenridge Brewery's website and found 9 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Breckenridge Brewery: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://www.breckbrew.com/. We found 9 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-6-1796514725397.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:18.786Z"
+    },
+    {
+      "id": 7,
+      "name": "Snooze, an A.M. Eatery",
+      "url": "https://snoozeeatery.com",
+      "city": "Denver",
+      "state": "CO",
+      "category": "Casual dining",
+      "contactName": "",
+      "contactEmail": "",
+      "sample": 1,
+      "status": "ready",
+      "score": 50,
+      "audit": "{\"fetchedAt\":\"2026-12-06T00:06:18.787Z\",\"ok\":false,\"httpStatus\":403,\"finalUrl\":\"https://snoozeeatery.com\",\"https\":true,\"responseMs\":38,\"pageKb\":5,\"title\":\"\",\"description\":\"\",\"viewport\":false,\"openGraph\":false,\"schemaOrg\":false,\"platform\":\"Unknown\",\"socials\":{},\"phone\":false,\"booking\":false,\"copyrightYear\":null,\"h1Count\":0,\"imgCount\":0,\"imgNoAlt\":0,\"issues\":[{\"severity\":\"med\",\"text\":\"Site blocks automated visitors (HTTP 403). AI assistants and some search tools may be blocked too, which can hide the venue from AI answers\"},{\"severity\":\"low\",\"text\":\"Full audit queued for a human reviewer\"}],\"strengths\":[],\"error\":\"blocked\"}",
+      "pkg": "{\"recommendedTier\":\"leader\",\"tierReason\":\"Based on the number of high-severity gaps found on the current site.\",\"headline\":\"Snooze, an A.M. Eatery: a modern site and a full month of local social, handled for you\",\"website\":{\"heroHeadline\":\"Denver's favorite casual dining\",\"heroSub\":\"Fast, mobile-first and built to turn searches into visits.\",\"cta\":\"Plan your visit\",\"sections\":[{\"title\":\"What we're known for\",\"body\":\"Signature offerings, written in your voice.\"},{\"title\":\"This week\",\"body\":\"Specials and events pulled from your Loop TV promos.\"},{\"title\":\"Find us\",\"body\":\"Map, hours and tap-to-call.\"}],\"pages\":[\"Home\",\"Menu / Services\",\"Events\",\"About\",\"Contact\"]},\"sponsored\":{\"title\":\"Inside Snooze, an A.M. Eatery: why Denver keeps coming back\",\"dek\":\"A neighborhood profile.\",\"body\":\"Snooze, an A.M. Eatery has become a fixture in Denver. This sponsored profile introduces the team, the experience and what to try first.\",\"nationalTitle\":\"Local spotlight: Snooze, an A.M. Eatery in Denver, CO\",\"nationalDek\":\"Part of the Loop TV venue series.\"},\"social\":{\"strategy\":\"Three posts a week anchored to your busiest days, with short video every week.\",\"audience\":\"Adults 21-54 within 8 miles of Denver\",\"radiusMiles\":8,\"channels\":[\"Instagram\",\"Facebook\",\"TikTok\",\"Google Business Profile\"],\"posts\":[{\"day\":1,\"channel\":\"Instagram\",\"copy\":\"Week 1 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":5,\"channel\":\"Facebook\",\"copy\":\"Week 1 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":9,\"channel\":\"TikTok\",\"copy\":\"Week 2 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":13,\"channel\":\"Google Business Profile\",\"copy\":\"Week 2 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":17,\"channel\":\"Instagram\",\"copy\":\"Week 3 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":21,\"channel\":\"Facebook\",\"copy\":\"Week 3 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":25,\"channel\":\"TikTok\",\"copy\":\"Week 4 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"},{\"day\":29,\"channel\":\"Google Business Profile\",\"copy\":\"Week 4 at Snooze, an A.M. Eatery: come see what's new.\",\"visual\":\"Short vertical clip of the venue\"}]},\"video\":{\"title\":\"Snooze, an A.M. Eatery x Loop TV Growth\",\"scenes\":[{\"headline\":\"Your site today\",\"narration\":\"We reviewed Snooze, an A.M. Eatery's website and found 2 things holding it back.\"},{\"headline\":\"A new website\",\"narration\":\"We rebuild it mobile-first, with booking and tap-to-call up front.\"},{\"headline\":\"Sponsored stories\",\"narration\":\"Each month we publish a story about you on your site and on the Loop TV national site.\"},{\"headline\":\"Social, every week\",\"narration\":\"An AI workforce plans, writes and schedules your posts, and you approve with one tap.\"},{\"headline\":\"Start this week\",\"narration\":\"Plans start at 2,495 dollars a month. Pick a plan and we go live within days.\"}]},\"emails\":[{\"day\":0,\"subject\":\"Snooze, an A.M. Eatery: we reviewed your website\",\"body\":\"Hi,\\n\\nAs a Loop TV venue partner, we ran a free review of https://snoozeeatery.com. We found 2 fixable issues and built you a new site mockup and a month of social posts.\\n\\nYour personalized plan is ready to view.\"},{\"day\":3,\"subject\":\"Your month of posts is drafted\",\"body\":\"Hi,\\n\\nWe drafted your social calendar. Take a look and approve what you like.\"},{\"day\":7,\"subject\":\"Last call on your free site mockup\",\"body\":\"Hi,\\n\\nYour mockup stays reserved for one more week.\"}]}",
+      "pkgSource": "template",
+      "audio": "venue-7-1796514728403.mp3",
+      "outreach": "draft",
+      "publish": "draft",
+      "plan": null,
+      "onboarding": null,
+      "monthVersion": 0,
+      "updatedAt": "2026-12-06T00:06:18.827Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": 63,
+      "venueId": 7,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:18.827Z"
+    },
+    {
+      "id": 62,
+      "venueId": 7,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Mountain West venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:18.827Z"
+    },
+    {
+      "id": 61,
+      "venueId": 7,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:18.827Z"
+    },
+    {
+      "id": 60,
+      "venueId": 7,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Snooze, an A.M. Eatery in Denver, CO\"",
+      "ts": "2026-12-06T00:06:18.827Z"
+    },
+    {
+      "id": 59,
+      "venueId": 7,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Denver's favorite casual dining\"",
+      "ts": "2026-12-06T00:06:18.826Z"
+    },
+    {
+      "id": 58,
+      "venueId": 7,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:18.826Z"
+    },
+    {
+      "id": 57,
+      "venueId": 7,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:18.825Z"
+    },
+    {
+      "id": 56,
+      "venueId": 7,
+      "agent": "Site Auditor",
+      "message": "Could not fully load site (blocked). Score 50/100",
+      "ts": "2026-12-06T00:06:18.825Z"
+    },
+    {
+      "id": 55,
+      "venueId": 7,
+      "agent": "Site Auditor",
+      "message": "Visiting https://snoozeeatery.com",
+      "ts": "2026-12-06T00:06:18.787Z"
+    },
+    {
+      "id": 54,
+      "venueId": 6,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:18.786Z"
+    },
+    {
+      "id": 53,
+      "venueId": 6,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Mountain West venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:18.786Z"
+    },
+    {
+      "id": 52,
+      "venueId": 6,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:18.786Z"
+    },
+    {
+      "id": 51,
+      "venueId": 6,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Breckenridge Brewery in Littleton, CO\"",
+      "ts": "2026-12-06T00:06:18.786Z"
+    },
+    {
+      "id": 50,
+      "venueId": 6,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Littleton's favorite brewery and restaurant\"",
+      "ts": "2026-12-06T00:06:18.786Z"
+    },
+    {
+      "id": 49,
+      "venueId": 6,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:18.785Z"
+    },
+    {
+      "id": 48,
+      "venueId": 6,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:18.784Z"
+    },
+    {
+      "id": 47,
+      "venueId": 6,
+      "agent": "Site Auditor",
+      "message": "Read 0 KB in 408 ms on Custom / unknown. Score 27/100, 9 issues",
+      "ts": "2026-12-06T00:06:18.784Z"
+    },
+    {
+      "id": 46,
+      "venueId": 6,
+      "agent": "Site Auditor",
+      "message": "Visiting https://breckenridgebrewery.com",
+      "ts": "2026-12-06T00:06:18.374Z"
+    },
+    {
+      "id": 45,
+      "venueId": 5,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:18.374Z"
+    },
+    {
+      "id": 44,
+      "venueId": 5,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Mountain West venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:18.374Z"
+    },
+    {
+      "id": 43,
+      "venueId": 5,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:18.374Z"
+    },
+    {
+      "id": 42,
+      "venueId": 5,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Movement Climbing + Fitness in Denver, CO\"",
+      "ts": "2026-12-06T00:06:18.373Z"
+    },
+    {
+      "id": 41,
+      "venueId": 5,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Denver's favorite gym\"",
+      "ts": "2026-12-06T00:06:18.373Z"
+    },
+    {
+      "id": 40,
+      "venueId": 5,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:18.373Z"
+    },
+    {
+      "id": 39,
+      "venueId": 5,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:18.372Z"
+    },
+    {
+      "id": 38,
+      "venueId": 5,
+      "agent": "Site Auditor",
+      "message": "Read 624 KB in 310 ms on Custom / unknown. Score 92/100, 1 issues",
+      "ts": "2026-12-06T00:06:18.371Z"
+    },
+    {
+      "id": 37,
+      "venueId": 5,
+      "agent": "Site Auditor",
+      "message": "Visiting https://movementgyms.com",
+      "ts": "2026-12-06T00:06:18.054Z"
+    },
+    {
+      "id": 36,
+      "venueId": 4,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:18.054Z"
+    },
+    {
+      "id": 35,
+      "venueId": 4,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Mountain West venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:18.054Z"
+    },
+    {
+      "id": 34,
+      "venueId": 4,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:18.054Z"
+    },
+    {
+      "id": 33,
+      "venueId": 4,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Novo Coffee in Denver, CO\"",
+      "ts": "2026-12-06T00:06:18.053Z"
+    },
+    {
+      "id": 32,
+      "venueId": 4,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Denver's favorite coffee shop\"",
+      "ts": "2026-12-06T00:06:18.053Z"
+    },
+    {
+      "id": 31,
+      "venueId": 4,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:18.053Z"
+    },
+    {
+      "id": 30,
+      "venueId": 4,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:18.052Z"
+    },
+    {
+      "id": 29,
+      "venueId": 4,
+      "agent": "Site Auditor",
+      "message": "Read 119 KB in 1376 ms on WordPress. Score 81/100, 3 issues",
+      "ts": "2026-12-06T00:06:18.051Z"
+    },
+    {
+      "id": 28,
+      "venueId": 4,
+      "agent": "Site Auditor",
+      "message": "Visiting https://novobrew.com",
+      "ts": "2026-12-06T00:06:16.674Z"
+    },
+    {
+      "id": 27,
+      "venueId": 3,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:16.673Z"
+    },
+    {
+      "id": 26,
+      "venueId": 3,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Central venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:16.673Z"
+    },
+    {
+      "id": 25,
+      "venueId": 3,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:16.673Z"
+    },
+    {
+      "id": 24,
+      "venueId": 3,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Sports Column in Iowa City, IA\"",
+      "ts": "2026-12-06T00:06:16.673Z"
+    },
+    {
+      "id": 23,
+      "venueId": 3,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Iowa City's favorite sports bar\"",
+      "ts": "2026-12-06T00:06:16.673Z"
+    },
+    {
+      "id": 22,
+      "venueId": 3,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:16.672Z"
+    },
+    {
+      "id": 21,
+      "venueId": 3,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:16.671Z"
+    },
+    {
+      "id": 20,
+      "venueId": 3,
+      "agent": "Site Auditor",
+      "message": "Read 115 KB in 741 ms on WordPress. Score 54/100, 6 issues",
+      "ts": "2026-12-06T00:06:16.671Z"
+    },
+    {
+      "id": 19,
+      "venueId": 3,
+      "agent": "Site Auditor",
+      "message": "Visiting https://sportscolumn.com",
+      "ts": "2026-12-06T00:06:15.928Z"
+    },
+    {
+      "id": 18,
+      "venueId": 2,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:15.927Z"
+    },
+    {
+      "id": 17,
+      "venueId": 2,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Mountain West venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:15.927Z"
+    },
+    {
+      "id": 16,
+      "venueId": 2,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:15.927Z"
+    },
+    {
+      "id": 15,
+      "venueId": 2,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Floyd's 99 Barbershop in Denver, CO\"",
+      "ts": "2026-12-06T00:06:15.927Z"
+    },
+    {
+      "id": 14,
+      "venueId": 2,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Denver's favorite barbershop\"",
+      "ts": "2026-12-06T00:06:15.927Z"
+    },
+    {
+      "id": 13,
+      "venueId": 2,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:15.926Z"
+    },
+    {
+      "id": 12,
+      "venueId": 2,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:15.925Z"
+    },
+    {
+      "id": 11,
+      "venueId": 2,
+      "agent": "Site Auditor",
+      "message": "Read 194 KB in 574 ms on WordPress. Score 100/100, 0 issues",
+      "ts": "2026-12-06T00:06:15.925Z"
+    },
+    {
+      "id": 10,
+      "venueId": 2,
+      "agent": "Site Auditor",
+      "message": "Visiting https://floydsbarbershop.com",
+      "ts": "2026-12-06T00:06:15.349Z"
+    },
+    {
+      "id": 9,
+      "venueId": 1,
+      "agent": "Video Producer",
+      "message": "Video explainer narration recorded",
+      "ts": "2026-12-06T00:06:15.348Z"
+    },
+    {
+      "id": 8,
+      "venueId": 1,
+      "agent": "Outreach Agent",
+      "message": "3-email HubSpot sequence drafted for the Mountain West venue team. Waiting for your approval",
+      "ts": "2026-12-06T00:06:15.348Z"
+    },
+    {
+      "id": 7,
+      "venueId": 1,
+      "agent": "Social Strategist",
+      "message": "8 posts planned across Instagram, Facebook, TikTok, Google Business Profile, 8-mile targeting",
+      "ts": "2026-12-06T00:06:15.348Z"
+    },
+    {
+      "id": 6,
+      "venueId": 1,
+      "agent": "Content Editor",
+      "message": "Sponsored story drafted for venue site and Loop TV national: \"Local spotlight: Wynkoop Brewing Company in Denver, CO\"",
+      "ts": "2026-12-06T00:06:15.348Z"
+    },
+    {
+      "id": 5,
+      "venueId": 1,
+      "agent": "Web Builder",
+      "message": "Website mockup ready: \"Denver's favorite brewpub and bar\"",
+      "ts": "2026-12-06T00:06:15.347Z"
+    },
+    {
+      "id": 4,
+      "venueId": 1,
+      "agent": "Offer Architect",
+      "message": "AI generation unavailable, used template package: Could not resolve authentication method. Expected one of apiKey, authToken, credentials, config, or profile to be set. O",
+      "ts": "2026-12-06T00:06:15.346Z"
+    },
+    {
+      "id": 3,
+      "venueId": 1,
+      "agent": "Offer Architect",
+      "message": "Drafting website, sponsored story, 30-day social plan, video script and outreach",
+      "ts": "2026-12-06T00:06:15.342Z"
+    },
+    {
+      "id": 2,
+      "venueId": 1,
+      "agent": "Site Auditor",
+      "message": "Read 218 KB in 1009 ms on WordPress. Score 89/100, 2 issues",
+      "ts": "2026-12-06T00:06:15.342Z"
+    },
+    {
+      "id": 1,
+      "venueId": 1,
+      "agent": "Site Auditor",
+      "message": "Visiting https://wynkoop.com",
+      "ts": "2026-12-06T00:06:14.329Z"
+    }
+  ]
+}

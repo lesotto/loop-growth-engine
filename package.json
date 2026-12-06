@@ -1,5 +1,5 @@
 {
-  "name": "rest-express",
+  "name": "loop-growth-engine",
   "version": "1.0.0",
   "license": "MIT",
   "type": "module",
@@ -8,7 +8,9 @@
     "build": "tsx script/build.ts",
     "start": "NODE_ENV=production node dist/index.cjs",
     "check": "tsc",
-    "db:push": "drizzle-kit push"
+    "db:push": "drizzle-kit push",
+    "vercel-build": "tsx script/vercel-build.ts",
+    "seed:demo": "tsx script/seed-demo.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
@@ -106,5 +108,8 @@
     "drizzle-kit": {
       "@esbuild-kit/esm-loader": "npm:tsx@^4.20.4"
     }
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

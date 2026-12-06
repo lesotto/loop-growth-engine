@@ -205,7 +205,13 @@ export async function sweep(ids: number[]) {
   sweepState.running = false; sweeping = false;
 }
 
-export const MEDIA_DIR = path.resolve("media");
+const DATA_DIR = process.env.DATA_DIR || (process.env.VERCEL ? "/tmp/loop-growth" : ".");
+export const MEDIA_DIR = process.env.VERCEL ? path.join(DATA_DIR, "media") : path.resolve("media");
+export function mediaFile(file: string) {
+  const name = path.basename(file);
+  const candidates = [path.join(MEDIA_DIR, name), path.resolve("media", name), path.join(process.cwd(), "media", name)];
+  return candidates.find(p => fs.existsSync(p)) || candidates[0];
+}
 export function renderVoiceover(id: number, text: string): Promise<string> {
   fs.mkdirSync(MEDIA_DIR, { recursive: true });
   const file = `venue-${id}-${Date.now()}.mp3`;
